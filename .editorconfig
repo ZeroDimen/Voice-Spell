@@ -1,0 +1,57 @@
+# EditorConfig — Voice Spell Multiplayer
+# https://editorconfig.org/
+#
+# 새 파일을 만들 때 IDE가 이 규칙대로 들여쓰기/EOL/인코딩을 자동 적용한다.
+# 기존 파일은 "파일 → 줄 끝 → LF로 변환" 같은 메뉴로 직접 변환 필요.
+# git 레벨 line ending 정규화는 .gitattributes 가 담당.
+
+root = true
+
+# ─── 모든 파일 공통 ───
+[*]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# ─── C# 소스 ───
+[*.cs]
+indent_size = 4
+# C# 코드 스타일 규칙 (Roslyn 인식)
+csharp_new_line_before_open_brace = all
+csharp_indent_case_contents = true
+csharp_indent_switch_labels = true
+csharp_space_after_keywords_in_control_flow_statements = true
+
+# ─── Unity 자산 (변경 금지: 이걸 LF로 일괄 변환하면 메타데이터 깨짐) ───
+[*.{unity,prefab,asset,mat,anim,controller,asmdef,uxml,uss}]
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = false
+
+# ─── 마크다운 (trailing whitespace 가 줄바꿈 의미라 보존) ───
+[*.md]
+trim_trailing_whitespace = false
+indent_size = 2
+
+# ─── JSON / YAML / XML ───
+[*.{json,yaml,yml,xml}]
+indent_size = 2
+
+# ─── 셰이더 ───
+[*.{shader,cginc,hlsl}]
+indent_size = 4
+
+# ─── Windows 배치 / PowerShell (Windows 도구라 CRLF 유지) ───
+[*.{bat,cmd,ps1}]
+end_of_line = crlf
+
+# ─── 바이너리 / 모델 (편집 안 함) ───
+[*.{bin,fbx,png,jpg,jpeg,wav,mp3,ogg,unitypackage}]
+charset = unset
+end_of_line = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+indent_style = unset

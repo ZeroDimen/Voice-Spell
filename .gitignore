@@ -104,3 +104,31 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# === Voice Spell project-specific ===
+
+# 임시 에디터 도구 (CLAUDE.md / GAME_DESIGN.md 작성/관리용)
+Assets/Editor/_Temp*
+Assets/Editor/Write*.cs
+Assets/Editor/Write*.cs.meta
+Assets/Editor/PhotonReorg*.cs
+Assets/Editor/PhotonReorg*.cs.meta
+Assets/Editor/CheckProjectRootFiles.cs
+Assets/Editor/CheckProjectRootFiles.cs.meta
+Assets/Editor/DumpProjectRootFile.cs
+Assets/Editor/DumpProjectRootFile.cs.meta
+Assets/Editor/FixGitignore.cs
+Assets/Editor/FixGitignore.cs.meta
+Assets/Editor/UpdateClaudeMdSection0.cs
+Assets/Editor/UpdateClaudeMdSection0.cs.meta
+
+# Whisper 모델 — git LFS 로 관리 (.gitattributes 참조)
+# LFS 사용 안 하면 아래 두 줄 주석 해제하여 완전 제외:
+# Assets/StreamingAssets/Whisper/*.bin
+# Assets/StreamingAssets/Whisper/*.bin.meta
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

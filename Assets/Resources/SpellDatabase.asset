@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df02d70b651084d40ac0df4fc1190cc9, type: 3}
+  m_Name: SpellDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::SpellDatabase
+  spells:
+  - isEnabled: 1
+    keyword: "\uD654\uC5FC"
+    prefabName: Fireball
+    matchMaxDistanceOverride: 0
+    isProjectile: 1
+    requiresEnhancedKeyword: 0
+    restrictedToStartingElement: 1
+    requiredStartingElement: 0
+    learnedByDefault: 1
+    learningKey: 
+    manaCost: 15
+    damage: 7
+    projectileSpeed: 20
+    projectileLifetime: 5
+    healAmount: 30
+    effectDuration: 3
+    castSfx: {fileID: 0}
+    impactSfx: {fileID: 0}
+    sfxVolume: 1
+  - isEnabled: 1
+    keyword: "\uBE59\uACB0"
+    prefabName: FrostBolt
+    matchMaxDistanceOverride: 0
+    isProjectile: 1
+    requiresEnhancedKeyword: 0
+    restrictedToStartingElement: 1
+    requiredStartingElement: 1
+    learnedByDefault: 1
+    learningKey: 
+    manaCost: 18
+    damage: 6
+    projectileSpeed: 25
+    projectileLifetime: 5
+    healAmount: 0
+    effectDuration: 3
+    castSfx: {fileID: 0}
+    impactSfx: {fileID: 0}
+    sfxVolume: 1
+  - isEnabled: 1
+    keyword: "\uBC88\uAC1C"
+    prefabName: Lightning
+    matchMaxDistanceOverride: 0
+    isProjectile: 1
+    requiresEnhancedKeyword: 0
+    restrictedToStartingElement: 0
+    requiredStartingElement: 0
+    learnedByDefault: 0
+    learningKey: lightning
+    manaCost: 35
+    damage: 10
+    projectileSpeed: 35
+    projectileLifetime: 4
+    healAmount: 0
+    effectDuration: 0
+    castSfx: {fileID: 0}
+    impactSfx: {fileID: 0}
+    sfxVolume: 1
+  - isEnabled: 1
+    keyword: "\uBC29\uD328"
+    prefabName: Shield
+    matchMaxDistanceOverride: 0
+    isProjectile: 0
+    requiresEnhancedKeyword: 0
+    restrictedToStartingElement: 0
+    requiredStartingElement: 0
+    learnedByDefault: 0
+    learningKey: shield
+    manaCost: 30
+    damage: 0
+    projectileSpeed: 0
+    projectileLifetime: 1
+    healAmount: 0
+    effectDuration: 5
+    castSfx: {fileID: 0}
+    impactSfx: {fileID: 0}
+    sfxVolume: 1
